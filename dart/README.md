@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_timezonelookup: ^1.2.7
+  apiverve_timezonelookup: ^1.2.8
 ```
 
 Then run:
